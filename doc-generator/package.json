@@ -52,5 +52,8 @@
     "lint-staged": "17.6.1",
     "ts-node": "10.9.2",
     "typescript": "7.0.2"
+  },
+  "overrides": {
+    "jsonpath-plus": "11.3.0"
   }
 }

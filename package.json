@@ -93,6 +93,7 @@
     "typescript": "6.0.3"
   },
   "overrides": {
+    "jsonpath-plus": "11.3.0",
     "lodash": "$lodash",
     "mocha": {
       "glob": "14.0.6",
@@ -100,6 +101,7 @@
     }
   },
   "resolutions": {
+    "jsonpath-plus": "11.3.0",
     "lodash": "4.18.1",
     "mocha/glob": "14.0.6",
     "mocha/minimatch": "11.0.9"
