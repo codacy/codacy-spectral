@@ -62,6 +62,7 @@ Both generated artifacts above come from **`doc-generator/index.ts`** (a separat
 | `doc-generator/package.json` → same `@stoplight/*` deps | The Spectral version used to *generate* docs — must match `package.json` | Bump in lockstep with the root `package.json`; regenerate `doc-generator/package-lock.json`. |
 | `Dockerfile` → `NODE_IMAGE_VERSION` build arg | Node base image for all three build stages | Only bump if required/desired; confirm the tag exists on Docker Hub (`node:<version>-alpine<...>`). |
 | `.circleci/config.yml` → `codacy/base`, `codacy/plugins-test`, `circleci/node` orbs | Shared CircleCI steps (checkout/version, Node test job, plugins-test run, docker publish, tag) | Check the latest published version of each orb before bumping. |
+| `package.json` → `overrides`/`resolutions`, `doc-generator/package.json` → `overrides` (`jsonpath-plus`) | Forces jsonpath-plus ≥ 11.0.1 (CVE-2026-135499) while `@stoplight/spectral-core` still requires `^10.3.0` | On a Spectral bump, drop all three entries once spectral-core accepts jsonpath-plus 11; until then, bump them to the latest 11.x. |
 
 Other, non-version-pinned dependencies (`axios`, `eslint`, `typescript`, `mocha`, etc., in both `package.json` files) are bumped opportunistically via Dependabot-style commits (see git history: many prior commits are titled "Bump `<dep>` from `X` to `Y`") — same regeneration/verification steps apply.
 

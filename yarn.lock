@@ -156,15 +156,15 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
-"@jsep-plugin/assignment@^1.3.0":
-  version "1.3.0"
-  resolved "https://registry.npmjs.org/@jsep-plugin/assignment/-/assignment-1.3.0.tgz"
-  integrity sha512-VVgV+CXrhbMI3aSusQyclHkenWSAm95WaiKrMxRFam3JSUiIaQjoMIw2sEs/OX4XifnqeQUN4DYbJjlA8EfktQ==
+"@jsep-plugin/assignment@^1.4.0":
+  version "1.4.0"
+  resolved "https://registry.npmjs.org/@jsep-plugin/assignment/-/assignment-1.4.0.tgz"
+  integrity sha512-nw2Px23Eirx0PFTVoPrb3FEq9Wkmg6vxcDtt38MtBCf1G0tjLCB9cK+3seOXyiw+6+aalgYhvJabQbWwMVKlEQ==
 
-"@jsep-plugin/regex@^1.0.1", "@jsep-plugin/regex@^1.0.4":
-  version "1.0.4"
-  resolved "https://registry.npmjs.org/@jsep-plugin/regex/-/regex-1.0.4.tgz"
-  integrity sha512-q7qL4Mgjs1vByCaTnDFcBnV9HS7GVPJX5vyVoCgZHNSC9rjwIlmbXG5sUuorR5ndfHAIlJ8pVStxvjXHbNvtUg==
+"@jsep-plugin/regex@^1.0.1", "@jsep-plugin/regex@^1.1.0":
+  version "1.1.0"
+  resolved "https://registry.npmjs.org/@jsep-plugin/regex/-/regex-1.1.0.tgz"
+  integrity sha512-2Vkbda+XRjK6VTI6Lrh0sNBuMT8mZ51EhqMvO+V2rSdmqjs7NAGssxPZfkL23EFzYfSrvxyd1ZjOdqPQMM50og==
 
 "@jsep-plugin/ternary@^1.0.2":
   version "1.1.4"
@@ -1558,10 +1558,10 @@ js-yaml@^5.0.0:
   dependencies:
     argparse "^3.0.3"
 
-jsep@^0.4.0||^1.0.0, jsep@^1.2.0, jsep@^1.4.0:
-  version "1.4.0"
-  resolved "https://registry.npmjs.org/jsep/-/jsep-1.4.0.tgz"
-  integrity sha512-B7qPcEVE3NVkmSJbaYxvv4cHkVW7DQsZz13pUMrfS8z8Q/BuShN+gcTXrUlPiGqM2/t/EEaI030bpxMqY8gMlw==
+jsep@^0.4.0||^1.0.0, jsep@^1.2.0, jsep@^1.6.0:
+  version "1.6.0"
+  resolved "https://registry.npmjs.org/jsep/-/jsep-1.6.0.tgz"
+  integrity sha512-Y8Tr54CX7B5YGAwo7/n8eumidEX3Opx98RyyQVnlHqUaZcPA8uUzL2v1rshr9ypW9Q6hNjfJtg3sL+8kaNE7TA==
 
 json-schema-traverse@^0.4.1:
   version "0.4.1"
@@ -1583,14 +1583,14 @@ jsonc-parser@~2.2.1:
   resolved "https://registry.npmjs.org/jsonc-parser/-/jsonc-parser-2.2.1.tgz"
   integrity sha512-o6/yDBYccGvTz1+QFevz6l6OBZ2+fMVu2JZ9CIhzsYRX4mjaK5IyX9eldUdCmga16zlgQxyrj5pt9kzuj2C02w==
 
-jsonpath-plus@^10.3.0, "jsonpath-plus@^6.0.1 || ^10.1.0":
-  version "10.3.0"
-  resolved "https://registry.npmjs.org/jsonpath-plus/-/jsonpath-plus-10.3.0.tgz"
-  integrity sha512-8TNmfeTCk2Le33A3vRRwtuworG/L5RrgMvdjhKZxvyShO+mBu2fP50OWUjRLNtvw344DdDarFh9buFAZs5ujeA==
+jsonpath-plus@11.3.0:
+  version "11.3.0"
+  resolved "https://registry.npmjs.org/jsonpath-plus/-/jsonpath-plus-11.3.0.tgz"
+  integrity sha512-l7zpg7itqXMNbyVXrPWvR0976Rx2cirJ1Stqt3Xf/2VYPlMMefgnAGJ7WQNMkvO5nxhTspZdlGE/p5SH3cW8mw==
   dependencies:
-    "@jsep-plugin/assignment" "^1.3.0"
-    "@jsep-plugin/regex" "^1.0.4"
-    jsep "^1.4.0"
+    "@jsep-plugin/assignment" "^1.4.0"
+    "@jsep-plugin/regex" "^1.1.0"
+    jsep "^1.6.0"
 
 jsonpointer@^5.0.0:
   version "5.0.1"
