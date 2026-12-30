@@ -93,6 +93,7 @@
     "typescript": "6.0.3"
   },
   "overrides": {
+    "js-yaml@4": "^4.3.3",
     "jsonpath-plus": "11.3.0",
     "lodash": "$lodash",
     "mocha": {
